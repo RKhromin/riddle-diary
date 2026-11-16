@@ -15,6 +15,13 @@ const PORT = process.env.PORT || 3000;
 const INDEX = path.join(__dirname, "index.html");
 const MAX_PEERS = 8;                 // максимум людей в одной комнате
 const EMPTY_ROOM_TTL = 30 * 60 * 1000; // пустую комнату помним 30 минут
+const PUBLIC_DIR = path.join(__dirname, "public");
+const MIME = {
+  ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8",
+  ".json": "application/json; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".pdf": "application/pdf",
+  ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif",
+  ".svg": "image/svg+xml", ".ico": "image/x-icon", ".woff2": "font/woff2",
+};
 const MAX_BG = 1500000;              // фон-картинка: не больше ~1,5 МБ
 
 // Фон по умолчанию: файл default-bg.jpg лежит рядом с server.js. Если файла нет — обычная бумага.
@@ -141,6 +148,31 @@ const server = http.createServer((req, res) => {
       });
       res.end(data);
     });
+  }
+  // Папка public: любые файлы из неё открываются по своему имени (например, /imperio-9x4k2.html).
+  // Каталоги не показываются, выйти за пределы папки нельзя.
+  if (req.method === "GET" || req.method === "HEAD") {
+    let rel = "";
+    try { rel = decodeURIComponent(url); } catch (e) {}
+    const parts = rel.split("/").filter(Boolean);
+    const ext = path.extname(rel).toLowerCase();
+    if (rel && !rel.includes("\0") && parts.length && !parts.some((p) => p.startsWith(".") || p === "..") && MIME[ext]) {
+      const file = path.join(PUBLIC_DIR, ...parts);
+      if (file.startsWith(PUBLIC_DIR + path.sep)) {
+        return fs.stat(file, (err, st) => {
+          if (err || !st.isFile()) { res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }); return res.end("Not found"); }
+          res.writeHead(200, {
+            "Content-Type": MIME[ext],
+            "Content-Length": st.size,
+            "Cache-Control": ext === ".html" ? "no-cache" : "public, max-age=86400",
+            "X-Content-Type-Options": "nosniff",
+            "X-Robots-Tag": "noindex, nofollow", // не показывать в поисковиках
+          });
+          if (req.method === "HEAD") return res.end();
+          fs.createReadStream(file).pipe(res);
+        });
+      }
+    }
   }
   res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
   res.end("Not found");
