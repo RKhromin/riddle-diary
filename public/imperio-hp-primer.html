@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гарри Поттер за 5 минут — Закрытый Клуб «Империо»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14121a;--card:#1e1b26;--line:#2f2a3a;--ink:#ece6d8;--muted:#a59e90;--gold:#d8b46a;
+--order:#d0603f;--de:#3f9a6e;--ministry:#a074cf;--alch:#5b84d8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;
+background-image:radial-gradient(1200px 500px at 50% -200px,#2b2440 0,transparent 70%)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:.01em}
+.hero{text-align:center;padding:26px 0 8px}
+.hero .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:44px;line-height:1.05;margin:10px 0 12px}
+.hero p{color:var(--muted);margin:0 auto;max-width:520px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 8px}
+.nav a{color:var(--ink);text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:#1a1722}
+.nav a:hover{border-color:var(--gold)}
+section{margin-top:40px}
+h2{font-size:30px;margin:0 0 4px;display:flex;align-items:baseline;gap:10px}
+h2 .n{font-family:Inter,sans-serif;font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.1em}
+.lead{color:var(--muted);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.c b{display:block;font-size:15px;margin-bottom:3px}
+.c span{color:var(--muted);font-size:14px;line-height:1.45;display:block}
+.c i{font-style:normal;color:var(--gold)}
+.story{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.story p{margin:0 0 10px}.story p:last-child{margin:0}
+.fac{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:12px}
+.f{border-radius:14px;padding:14px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c)}
+.f b{display:block;color:var(--c);font-size:15px}.f small{display:block;color:var(--muted);font-size:13px;margin-top:4px;line-height:1.4}
+.f.order{--c:var(--order)}.f.de{--c:var(--de)}.f.ministry{--c:var(--ministry)}.f.alch{--c:var(--alch)}
+.spells{display:grid;grid-template-columns:1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sp{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:11px 16px;border-top:1px solid var(--line)}
+.sp:first-child{border-top:0}
+.sp b{color:var(--gold);font-weight:600}.sp span{color:var(--ink);font-size:15px}
+.sp em{font-style:normal;color:var(--muted)}
+@media(max-width:520px){.sp{grid-template-columns:1fr;gap:2px}.hero h1{font-size:36px}}
+.blood{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:560px){.blood{grid-template-columns:1fr}}
+.note{margin-top:12px;font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding:4px 0 4px 12px}
+.end{margin-top:44px;text-align:center;background:linear-gradient(180deg,#221d2e,#1a1722);border:1px solid var(--line);border-radius:18px;padding:24px 20px}
+.end h2{justify-content:center;font-size:28px}
+.end p{color:var(--muted);margin:6px auto 0;max-width:520px}
+footer{text-align:center;color:#6e685d;font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="k">Закрытый Клуб «Империо»</div>
+  <h1>Гарри Поттер<br>за 5 минут</h1>
+  <p>Если книги прошли мимо вас — не страшно. Здесь только то, что пригодится на вечере. Читается быстрее, чем остывает чай.</p>
+  <nav class="nav">
+    <a href="#world">Мир</a><a href="#who">Кто есть кто</a><a href="#forces">Силы</a><a href="#blood">Кровь</a><a href="#magic">Магия</a><a href="#night">Наш вечер</a>
+  </nav>
+</header>
+
+<section id="world">
+  <h2>Мир за 30 секунд</h2>
+  <div class="story">
+    <p>Рядом с обычными людьми тайно живут волшебники. Обычных людей они зовут <i style="font-style:normal;color:var(--gold)">маглами</i> и стараются им не попадаться.</p>
+    <p>Юные волшебники учатся в школе магии <b>Хогвартс</b>. Главный герой книг, <b>Гарри Поттер</b>, — мальчик, который выжил после нападения самого страшного тёмного мага, <b>Волан-де-Морта</b>. Семь книг — это история их войны.</p>
+    <p>Война закончилась <b>Битвой за Хогвартс</b> в 1998 году: Волан-де-Морт погиб, его сторонники отправились в тюрьму. С тех пор прошло больше двадцати лет. Наша история начинается сейчас.</p>
+  </div>
+</section>
+
+<section id="who">
+  <h2>Кто есть кто</h2>
+  <p class="lead">Имена, которые вы услышите на вечере.</p>
+  <div class="grid">
+    <div class="c"><b>Гарри Поттер</b><span>Герой войны, победитель Волан-де-Морта. На вечере его нет, но его все помнят.</span></div>
+    <div class="c"><b>Гермиона Грейнджер</b><span>Лучшая подруга Гарри и самая умная волшебница своего поколения. Родилась в семье маглов. С 2019 года — <i>Министр магии</i>.</span></div>
+    <div class="c"><b>Волан-де-Морт</b><span>Он же Тёмный Лорд, Тот-Кого-Нельзя-Называть. Мечтал о мире, где правят «чистокровные». Говорят, его видели снова…</span></div>
+    <div class="c"><b>Беллатриса Лестрейндж</b><span>Самая преданная и жестокая его последовательница. Фамилия Лестрейндж до сих пор звучит зловеще.</span></div>
+    <div class="c"><b>Семья Уизли</b><span>Большая рыжая семья волшебников, друзья Гарри. Миранда Уизли — главный редактор газеты.</span></div>
+    <div class="c"><b>Николас Фламель</b><span>Великий алхимик, создатель Философского камня. Жил больше 600 лет, но умер. Его тайное искусство утеряно.</span></div>
+    <div class="c"><b>Олливандер</b><span>Знаменитый мастер волшебных палочек. Каждого волшебника, говорят, палочка выбирает сама.</span></div>
+    <div class="c"><b>Трелони и Флитвик</b><span>Профессора Хогвартса: Трелони — прорицательница, Флитвик — мастер заклинаний.</span></div>
+  </div>
+</section>
+
+<section id="forces">
+  <h2>Силы и места</h2>
+  <div class="grid">
+    <div class="c"><b>Министерство магии</b><span>Правительство волшебников: законы, суды, секретность. В нём есть загадочный <i>Отдел Тайн</i>.</span></div>
+    <div class="c"><b>Орден Феникса</b><span>Тайное общество, которое боролось с Волан-де-Мортом. Его символ — феникс, птица, возрождающаяся из пепла.</span></div>
+    <div class="c"><b>Пожиратели смерти</b><span>Сторонники Тёмного Лорда. На руке у них <i>Чёрная метка</i> — знак принадлежности.</span></div>
+    <div class="c"><b>Азкабан</b><span>Тюрьма для волшебников на острове в море. Оттуда возвращаются другими людьми.</span></div>
+    <div class="c"><b>Гринготтс</b><span>Банк волшебников, где хозяйничают гоблины. Деньги — золотые <i>галеоны</i>.</span></div>
+    <div class="c"><b>«Ежедневный пророк»</b><span>Главная газета волшебного мира. Одна статья может испортить репутацию навсегда.</span></div>
+    <div class="c"><b>Больница Святого Мунго</b><span>Здесь лечат от проклятий, сглазов и неудачных заклинаний.</span></div>
+    <div class="c"><b>Домовые эльфы, гоблины, оборотни</b><span>Волшебные существа. Эльфы служат семьям и свободны, только если хозяин подарит им одежду. Оборотни в полнолуние превращаются в волков, и общество их сторонится.</span></div>
+  </div>
+</section>
+
+<section id="blood">
+  <h2>Вопрос крови</h2>
+  <p class="lead">Для многих волшебников важно, кто твои родители. В нашей игре это тоже важно.</p>
+  <div class="blood">
+    <div class="c"><b>Чистокровный</b><span>Все предки — волшебники. Старые семьи этим гордятся.</span></div>
+    <div class="c"><b>Полукровка</b><span>В семье есть и волшебники, и маглы. Таких большинство.</span></div>
+    <div class="c"><b>Маглорождённый</b><span>Родители — обычные люди, а ребёнок родился волшебником. Как Гермиона.</span></div>
+  </div>
+  <p class="note">«Грязнокровка» — грубое оскорбление маглорождённых. Сегодня травля по крови официально запрещена, но не все с этим согласны.</p>
+</section>
+
+<section id="magic">
+  <h2>Магия, которая пригодится</h2>
+  <p class="lead">На вечере заклинания — это карточки. Знать слова наизусть не нужно.</p>
+  <div class="spells">
+    <div class="sp"><b>Империо</b><span>Подчиняет чужую волю. Одно из трёх <em>Непростительных заклятий</em> — за них сажают в Азкабан.</span></div>
+    <div class="sp"><b>Экспеллиармус</b><span>Обезоруживает противника.</span></div>
+    <div class="sp"><b>Протего</b><span>Щит: отражает направленное на вас заклинание.</span></div>
+    <div class="sp"><b>Акцио</b><span>Притягивает нужный предмет к вам.</span></div>
+    <div class="sp"><b>Репаро</b><span>Чинит сломанное.</span></div>
+    <div class="sp"><b>Забвение</b><span>Стирает из памяти то, что человеку лучше не помнить.</span></div>
+    <div class="sp"><b>Сыворотка правды</b><span>Зелье, после которого невозможно солгать.</span></div>
+    <div class="sp"><b>Оборотное зелье</b><span>Выпил — и на час выглядишь как другой человек. <em>Именно его вы выпьете на входе.</em></span></div>
+    <div class="sp"><b>Феликс Фелицис</b><span>«Жидкая удача»: всё получается само.</span></div>
+    <div class="sp"><b>Маховик времени</b><span>Позволяет вернуться в прошлое. Официально все маховики уничтожены.</span></div>
+    <div class="sp"><b>Философский камень</b><span>Дарит бессмертие и превращает металл в золото. Создать его умел только Фламель.</span></div>
+    <div class="sp"><b>Непреложный обет</b><span>Клятва, которую нельзя нарушить: нарушивший умирает.</span></div>
+    <div class="sp"><b>Парселтанг</b><span>Змеиный язык. Говорящих на нём зовут <em>змееустами</em> — редкий и пугающий дар.</span></div>
+    <div class="sp"><b>Анимаг</b><span>Волшебник, который умеет превращаться в животное.</span></div>
+    <div class="sp"><b>Карта Мародёров</b><span>Волшебная карта, которая показывает тайные ходы и людей.</span></div>
+  </div>
+</section>
+
+<section id="night">
+  <h2>Наш вечер</h2>
+  <div class="story">
+    <p><b>Декабрь 2026 года.</b> Гермиона Грейнджер правит Министерством уже семь лет, и пришло время новых выборов Министра магии.</p>
+    <p>Волшебная элита собирается на закрытый вечер, чтобы неофициально выбрать своего кандидата. Но высокие гости рисковать не хотят: каждый передал <b>оборотное зелье</b> студенту Академии. Этот студент — вы. Вы приходите в чужом облике и действуете по чужим инструкциям.</p>
+  </div>
+  <div class="fac">
+    <div class="f ministry"><b>Министерство магии</b><small>Кандидат — Гермиона Грейнджер. Хочет сохранить порядок и власть.</small></div>
+    <div class="f order"><b>Новый Орден Феникса</b><small>Кандидат — Магнус Бранд. Наследники Ордена, борются с тёмными магами.</small></div>
+    <div class="f de"><b>Пожиратели смерти</b><small>Кандидат — Агнес Лестрейндж, наследница древнего рода.</small></div>
+    <div class="f alch"><b>Последние Алхимики</b><small>Ведёт Исидора Фламель. Власть им не нужна — они хотят создать новый Философский камень.</small></div>
+  </div>
+  <p class="note">У каждого гостя — своя роль, три личных задания и общая цель команды. В конце вечера — тайное голосование.</p>
+</section>
+
+<div class="end">
+  <h2>Главное — не бойтесь</h2>
+  <p>Знать книги наизусть не нужно. Всё, что важно для вашей роли, будет в карточке. А если запутаетесь — подходите к Магистру Клуба: он знает ответы на всё.</p>
+</div>
+
+<footer>Закрытый Клуб «Империо» · ролевая игра по мотивам мира Гарри Поттера</footer>
+</div>
+</body>
+</html>
